@@ -1,0 +1,270 @@
+{
+  "main": {
+    "id": "02a6a451a8e86d7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "58368565449c5eac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e9c6461128b60ded",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Philosophy Sep 22 2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Philosophy Sep 22 2025"
+            }
+          },
+          {
+            "id": "39234e7f88b39d66",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Political Science Sep 23 2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Political Science Sep 23 2025"
+            }
+          },
+          {
+            "id": "ff4e9c6afa66f6ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Political Science Sep 25 2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Political Science Sep 25 2025"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fad51c1bc1f977bd",
+    "type": "split",
+    "children": [
+      {
+        "id": "3579f0029180e162",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d286943062aaf877",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b65e3bdf2dfbde13",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:Euthyphro-dilemma",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5694fdf36e7db5ee",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fb2754f0034f069c",
+    "type": "split",
+    "children": [
+      {
+        "id": "5820a731ac5667f3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9e59468fa70e9415",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Political science Sep 9 2025.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Political science Sep 9 2025"
+            }
+          },
+          {
+            "id": "9062d879fd3ad149",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Political science Sep 9 2025.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Political science Sep 9 2025"
+            }
+          },
+          {
+            "id": "c467d6881ce3c642",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ae70f5366dd5a3a1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Political science Sep 9 2025.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Political science Sep 9 2025"
+            }
+          },
+          {
+            "id": "8a0d0d310eac1c9a",
+            "type": "leaf",
+            "state": {
+              "type": "highlights-sidebar",
+              "state": {},
+              "icon": "highlighter",
+              "title": "Highlights"
+            }
+          },
+          {
+            "id": "da6c4d9bdeff475d",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          },
+          {
+            "id": "10c6c61e66864ee5",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-visualizer",
+              "state": {},
+              "icon": "git-fork",
+              "title": "Smart connections visualizer"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 441.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "smart-connections:Open: Smart Chat": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Smart Connections: Open random connection": true,
+      "sidebar-highlights:Open highlights": false,
+      "smart-connections-visualizer:Open smart connections visualizer": false
+    }
+  },
+  "active": "ff4e9c6afa66f6ad",
+  "lastOpenFiles": [
+    "Political Science Sep 23 2025.md",
+    "Political Science Sep 25 2025.md",
+    "Philosophy Sep 22 2025.md",
+    "the interview/Content/EVPN-VXLAN.md",
+    "the interview/Zach/Zachs hardware knowledge.md",
+    "Philosophy Sep 8 2025.md",
+    "Philosophy sep 15 2025.md",
+    "the interview/Philosophy Sep 22 2025.md",
+    "Political Science Sep 18.md",
+    "the interview/Content/BGP Deep Dive.md",
+    "the interview/Philosophy Sep 17 2025.md",
+    "Political science Sep 9 2025.md",
+    "Political Science Sep 11 2025.md",
+    "the interview/Game plan.md",
+    "Screenshot 2025-09-13 at 9.48.10 PM.png",
+    "Philosophy Sep 3 2025.md",
+    "the interview/Content/Overlay v Underlay.md",
+    "the interview/Content/Crusoe network overview.md",
+    "the interview/TODO.md",
+    "the interview/Content/Spine and leaf video.md",
+    "the interview/Content/Routing protocols Simplified.md",
+    "the interview/Own words/Fiber hardware.md",
+    "the interview/Own words/Routing.md",
+    "the interview/Content/Proper Way to prepare video.md",
+    "the interview/Zach",
+    "the interview/Own words",
+    "the interview/Content",
+    "the interview",
+    "Philosophy Sep 10 2025.md",
+    "EUTHYPHRO Plato dialoge.md",
+    "euthyphro-dilemma.md"
+  ]
+}
